@@ -15,13 +15,13 @@ let package = Package(
         .library(name: "CIPA DC", targets: ["CIPA DC"])
     ],
     dependencies: [
-        .package(url: "https://github.com/rule-codes/cipa", branch: "main")
+        .package(url: "https://github.com/rule-codes/cipa-publications", branch: "main")
     ],
     targets: [
         .target(
             name: "CIPA DC",
             dependencies: [
-                .product(name: "CIPA", package: "cipa")
+                .product(name: "CIPA", package: "cipa-publications")
             ]
         )
     ],
