@@ -1,5 +1,7 @@
 # cipa-dc
 
+Not affiliated with, endorsed by or certified by CIPA.
+
 Shared namespace for the DC standards of CIPA.
 
 Class: standard.
